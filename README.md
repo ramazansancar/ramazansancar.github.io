@@ -238,7 +238,7 @@ looking for my website? go to
   kaynak köprü. Sadece bulut seri no + kullanıcı/şifre ile çalışır — yerel ağ
   (LAN) gerekmez.
 
-## Forks (274)
+## Forks (275)
 
 > **Note** I have forked a lot of projects for OSS contributions.
 
@@ -723,6 +723,10 @@ looking for my website? go to
 - [iv-org_invidious](https://github.com/ramazansancar/iv-org_invidious)
   ([homepage](https://invidious.io)) - Invidious is an alternative front-end to
   YouTube
+- [jack21_ClaudeCodeUsage](https://github.com/ramazansancar/jack21_ClaudeCodeUsage)
+  ([homepage](https://marketplace.visualstudio.com/items?itemName=growthjack.claude-code-usage)) -
+  VS Code extension for local Claude Code and OpenAI Codex token usage, cache,
+  quotas, and API-equivalent cost insights.
 - [jagrosh_GiveawayBot](https://github.com/ramazansancar/jagrosh_GiveawayBot)
   ([homepage](https://giveawaybot.party)) - 🎉 Hold giveaways quickly and easily
   on your Discord server!
