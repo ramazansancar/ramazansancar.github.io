@@ -238,7 +238,7 @@ looking for my website? go to
   kaynak köprü. Sadece bulut seri no + kullanıcı/şifre ile çalışır — yerel ağ
   (LAN) gerekmez.
 
-## Forks (275)
+## Forks (276)
 
 > **Note** I have forked a lot of projects for OSS contributions.
 
@@ -606,6 +606,11 @@ looking for my website? go to
   Yumod Chrome Extension
 - [6c65726f79_Transmissionic](https://github.com/ramazansancar/6c65726f79_Transmissionic) -
   Remote for Transmission Daemon
+- [ahnafnafee_songmirror](https://github.com/ramazansancar/ahnafnafee_songmirror)
+  ([homepage](https://songmirror.ahnafnafee.dev)) - SongMirror: self-hosted
+  playlist sync for Spotify, Apple Music, YouTube Music, Amazon Music, Deezer,
+  TIDAL, Qobuz & Jellyfin. Free, open-source Soundiiz / TuneMyMusic alternative
+  with N-way sync, transfers, and ISRC-accurate matching.
 - [alexjustesen_speedtest-tracker](https://github.com/ramazansancar/alexjustesen_speedtest-tracker)
   ([homepage](https://speedtest-tracker.dev/)) - Speedtest Tracker is a
   self-hosted application that monitors the performance and uptime of your
