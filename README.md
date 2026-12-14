@@ -7,7 +7,7 @@ catalogue info. if you want to learn how to set one up yourself, go to
 looking for my website? go to
 [https://ramazansancar.github.io](https://ramazansancar.github.io) instead.
 
-## Projects (91)
+## Projects (92)
 
 > **Note** Forks with more than 1 star are included in this list. This is
 > because a few forks are permenant forks of other projects.
@@ -165,6 +165,8 @@ looking for my website? go to
   No description provided.
 - [nodejs-express-passport-auth (1)](https://github.com/ramazansancar/nodejs-express-passport-auth) -
   No description provided.
+- [Offline_Music_Playlist_Exporter (1)](https://github.com/ramazansancar/Offline_Music_Playlist_Exporter) -
+  Export M3U8 from MP3 files.
 - [React-Projects-mesut (1)](https://github.com/ramazansancar/React-Projects-mesut) -
   A repository containing projects made using React
 - [streamcord-role-bot (1)](https://github.com/ramazansancar/streamcord-role-bot) -
@@ -238,7 +240,7 @@ looking for my website? go to
   kaynak köprü. Sadece bulut seri no + kullanıcı/şifre ile çalışır — yerel ağ
   (LAN) gerekmez.
 
-## Forks (276)
+## Forks (275)
 
 > **Note** I have forked a lot of projects for OSS contributions.
 
@@ -458,8 +460,6 @@ looking for my website? go to
   Simultaneous Delivery Plugin for OBS ≧ 26.1
 - [obsidian-translations](https://github.com/ramazansancar/obsidian-translations) -
   Help translate Obsidian into your language.
-- [Offline_Music_Playlist_Exporter](https://github.com/ramazansancar/Offline_Music_Playlist_Exporter) -
-  Export M3U8 from MP3 files.
 - [OnlineEDocumentShow](https://github.com/ramazansancar/OnlineEDocumentShow)
   ([homepage](https://hakanucaar.github.io/OnlineEDocumentShow/)) - Xml
   formatındaki eFatura, eİrsaliye, eArşiv belgesini online görüntüleme
