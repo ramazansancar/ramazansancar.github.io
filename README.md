@@ -55,6 +55,11 @@ looking for my website? go to
   API, which is part of the Internet Archive's Wayback Machine service.
 - [UzunMuhalefet_Legal-IPTV (4)](https://github.com/ramazansancar/UzunMuhalefet_Legal-IPTV) -
   No description provided.
+- [volume-booster-tab-extension (4)](https://github.com/ramazansancar/volume-booster-tab-extension)
+  ([homepage](https://chromewebstore.google.com/detail/volume-booster-tab/icmlbabfmbcmpjekdinfhblfpngadhad)) -
+  Boost any tab's volume up to 600% — with a limiter, equalizer and channel
+  balance. Works in Chrome, Firefox, Edge, Opera, Brave, Vivaldi and Safari.
+  Manifest V2 and V3 from one codebase.
 - [weatherApi (4)](https://github.com/ramazansancar/weatherApi)
   ([homepage](https://weatherapi.cyclic.app/)) - Open Weather API Backend
 - [.github (3)](https://github.com/ramazansancar/.github) - Sponsor button etc
@@ -66,11 +71,6 @@ looking for my website? go to
   ([homepage](https://spotify.ramazansancar.com.tr/)) - No description provided.
 - [various-viewing-activity (3)](https://github.com/ramazansancar/various-viewing-activity) -
   No description provided.
-- [volume-booster-tab-extension (3)](https://github.com/ramazansancar/volume-booster-tab-extension)
-  ([homepage](https://chromewebstore.google.com/detail/volume-booster-tab/icmlbabfmbcmpjekdinfhblfpngadhad)) -
-  Boost any tab's volume up to 600% — with a limiter, equalizer and channel
-  balance. Works in Chrome, Firefox, Edge, Opera, Brave, Vivaldi and Safari.
-  Manifest V2 and V3 from one codebase.
 - [webappalyzer-js (3)](https://github.com/ramazansancar/webappalyzer-js)
   ([homepage](https://www.npmjs.com/package/webappalyzer-js)) - The last commit
   of Wappalyzer before it went private
