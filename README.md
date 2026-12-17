@@ -240,7 +240,7 @@ looking for my website? go to
   kaynak köprü. Sadece bulut seri no + kullanıcı/şifre ile çalışır — yerel ağ
   (LAN) gerekmez.
 
-## Forks (275)
+## Forks (277)
 
 > **Note** I have forked a lot of projects for OSS contributions.
 
@@ -681,6 +681,8 @@ looking for my website? go to
 - [fffbbb_udf-viewer](https://github.com/ramazansancar/fffbbb_udf-viewer)
   ([homepage](https://raw.githack.com/ramazansancar/fffbbb_udf-viewer/master/index.html)) -
   UYAP, UDF görüntüleyici, viewer
+- [fkurnaz58_byd-smart-drive](https://github.com/ramazansancar/fkurnaz58_byd-smart-drive) -
+  No description provided.
 - [FluxpointDev_Translation](https://github.com/ramazansancar/FluxpointDev_Translation)
   ([homepage](https://fluxpoint.dev)) - Translation work for my Discord bots
 - [fmhy_FMHYedit](https://github.com/ramazansancar/fmhy_FMHYedit)
@@ -855,6 +857,9 @@ looking for my website? go to
   ([homepage](https://devtools.nuxt.com)) - Unleash Nuxt Developer Experience
 - [nzo66_tvproxy](https://github.com/ramazansancar/nzo66_tvproxy)
   ([homepage](https://nzo66-tvproxy.hf.space)) - FREE PROXY
+- [openaddresses-openaddresses](https://github.com/ramazansancar/openaddresses-openaddresses)
+  ([homepage](http://openaddresses.io/)) - A global repository of open address,
+  building, and parcel data.
 - [OpenRailwayMap_OpenRailwayMap](https://github.com/ramazansancar/OpenRailwayMap_OpenRailwayMap)
   ([homepage](http://www.openrailwaymap.org/)) - An OpenStreetMap-based project
   for creating a map of the world's railway infrastructure.
