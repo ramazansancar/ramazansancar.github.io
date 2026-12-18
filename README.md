@@ -7,7 +7,7 @@ catalogue info. if you want to learn how to set one up yourself, go to
 looking for my website? go to
 [https://ramazansancar.github.io](https://ramazansancar.github.io) instead.
 
-## Projects (92)
+## Projects (93)
 
 > **Note** Forks with more than 1 star are included in this list. This is
 > because a few forks are permenant forks of other projects.
@@ -115,6 +115,10 @@ looking for my website? go to
   ([homepage](https://accounts.klei.com)) - Klei Accounts Website Translations.
 - [KLU_Yemek (2)](https://github.com/ramazansancar/KLU_Yemek) - Kırklareli
   Üniversitesi Yemek Listesi Android Uygulaması
+- [koala73_worldmonitor (2)](https://github.com/ramazansancar/koala73_worldmonitor)
+  ([homepage](https://worldmonitor.app)) - Real-time global intelligence
+  dashboard — AI-powered news aggregation, geopolitical monitoring, and
+  infrastructure tracking in a unified situational awareness interface
 - [lisans (2)](https://github.com/ramazansancar/lisans) - No description
   provided.
 - [movie-web_docs (2)](https://github.com/ramazansancar/movie-web_docs) - Fork
@@ -175,6 +179,8 @@ looking for my website? go to
   No description provided.
 - [vercel-test (1)](https://github.com/ramazansancar/vercel-test) - No
   description provided.
+- [webmaster-gateway (1)](https://github.com/ramazansancar/webmaster-gateway) -
+  No description provided.
 - [website-homepage (1)](https://github.com/ramazansancar/website-homepage) - No
   description provided.
 - [yilmazev_protesto-api (1)](https://github.com/ramazansancar/yilmazev_protesto-api) -
@@ -233,14 +239,12 @@ looking for my website? go to
 - [Ulaknet_Stats (0)](https://github.com/ramazansancar/Ulaknet_Stats)
   ([homepage](https://ramazansancar.github.io/Ulaknet_Stats/)) - UlakNet Core
   Network Load Map
-- [webmaster-gateway (0)](https://github.com/ramazansancar/webmaster-gateway) -
-  No description provided.
 - [xmeye-wrapper (0)](https://github.com/ramazansancar/xmeye-wrapper) - XMEye /
   Xiongmai kameralarını tarayıcıda, reklamsız, eklentisiz izlemek için açık
   kaynak köprü. Sadece bulut seri no + kullanıcı/şifre ile çalışır — yerel ağ
   (LAN) gerekmez.
 
-## Forks (277)
+## Forks (276)
 
 > **Note** I have forked a lot of projects for OSS contributions.
 
@@ -408,10 +412,6 @@ looking for my website? go to
   ([homepage](https://api.orhanaydogdu.com.tr/deprem/api-docs/)) - Kandilli
   rasathanesinin son dakika depremler ve tarihe göre deprem listesi için ara API
   (last minute earthquakes in turkey)
-- [koala73_worldmonitor](https://github.com/ramazansancar/koala73_worldmonitor)
-  ([homepage](https://worldmonitor.app)) - Real-time global intelligence
-  dashboard — AI-powered news aggregation, geopolitical monitoring, and
-  infrastructure tracking in a unified situational awareness interface
 - [KodBilenBotTwitch](https://github.com/ramazansancar/KodBilenBotTwitch) - A
   Twitch bot for twitch.tv/kodbilen
 - [kodluyoruz-discord-register-bot](https://github.com/ramazansancar/kodluyoruz-discord-register-bot) -
