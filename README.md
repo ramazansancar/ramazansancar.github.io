@@ -244,7 +244,7 @@ looking for my website? go to
   kaynak köprü. Sadece bulut seri no + kullanıcı/şifre ile çalışır — yerel ağ
   (LAN) gerekmez.
 
-## Forks (276)
+## Forks (280)
 
 > **Note** I have forked a lot of projects for OSS contributions.
 
@@ -755,6 +755,9 @@ looking for my website? go to
   web application.
 - [joanbono_gap](https://github.com/ramazansancar/joanbono_gap) - Google Maps
   API checker
+- [joewdavies_awesome-frontend-gis](https://github.com/ramazansancar/joewdavies_awesome-frontend-gis)
+  ([homepage](https://joewdavies.github.io/awesome-frontend-gis/)) - Geospatial
+  resources for web development :earth_africa: 🗺️
 - [JorrinKievit_trestreamer](https://github.com/ramazansancar/JorrinKievit_trestreamer)
   ([homepage](https://restreamer.jorrinkievit.xyz)) - Desktop app for streaming
   movies and TV shows
@@ -792,6 +795,9 @@ looking for my website? go to
   Bir kanal yada gruptaki herşeyi dızlayın.... 🐍
 - [LayeredStudio-whoiser](https://github.com/ramazansancar/LayeredStudio-whoiser) -
   🌍 Easy to use WHOIS info for domains, TLDs and IPs
+- [Leaflet_Leaflet](https://github.com/ramazansancar/Leaflet_Leaflet)
+  ([homepage](https://leafletjs.com)) - 🍃 number one JavaScript library for
+  interactive maps 🇺🇦
 - [localsend_localsend](https://github.com/ramazansancar/localsend_localsend)
   ([homepage](https://localsend.org)) - An open-source cross-platform
   alternative to AirDrop
@@ -894,6 +900,9 @@ looking for my website? go to
   Removes the need for deathcare buildings in your Cities Skylines 2 city
 - [ruzbeh0_Time2Work](https://github.com/ramazansancar/ruzbeh0_Time2Work) -
   Time2Work Mod for Cities Skylines 2
+- [sacridini_Awesome-Geospatial](https://github.com/ramazansancar/sacridini_Awesome-Geospatial)
+  ([homepage](https://sacridini.github.io/Awesome-Geospatial/)) - Long list of
+  geospatial tools and resources
 - [samogod_mobese](https://github.com/ramazansancar/samogod_mobese) - Advanced
   object tracking system in Turkey Live CCTV footages.
 - [schematrix_HAS_Prepper_Disk](https://github.com/ramazansancar/schematrix_HAS_Prepper_Disk) -
@@ -920,6 +929,11 @@ looking for my website? go to
   ([homepage](https://filmacorn.vercel.app)) - 🎬 Crackle 클론코딩
 - [soheee-bae_Portfolio23](https://github.com/ramazansancar/soheee-bae_Portfolio23) -
   🏠 Portfolio (2023)
+- [sshuair_awesome-gis](https://github.com/ramazansancar/sshuair_awesome-gis) -
+  😎Awesome GIS is a collection of geospatial related sources, including
+  cartographic tools, geoanalysis tools, developer tools, data, conference &
+  communities, news, massive open online course, some amazing map sites, and
+  more.
 - [Star-nikki_CogniVisage](https://github.com/ramazansancar/Star-nikki_CogniVisage) -
   No description provided.
 - [strapi_strapi](https://github.com/ramazansancar/strapi_strapi)
