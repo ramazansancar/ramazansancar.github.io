@@ -244,7 +244,7 @@ looking for my website? go to
   kaynak köprü. Sadece bulut seri no + kullanıcı/şifre ile çalışır — yerel ağ
   (LAN) gerekmez.
 
-## Forks (280)
+## Forks (281)
 
 > **Note** I have forked a lot of projects for OSS contributions.
 
@@ -880,6 +880,9 @@ looking for my website? go to
   A Cities Skylines 2 mod for Citizen Entity Cleaner
 - [pi-hole_docs](https://github.com/ramazansancar/pi-hole_docs)
   ([homepage](https://docs.pi-hole.net/)) - The official Pi-hole documentation
+- [Project-ELYX_ATor](https://github.com/ramazansancar/Project-ELYX_ATor)
+  ([homepage](https://project-elyx.github.io/ATor/)) - See which Anna's Archive
+  torrents are dying, and get a list that fits your disk.
 - [publicsuffix_list](https://github.com/ramazansancar/publicsuffix_list)
   ([homepage](https://publicsuffix.org/)) - The Public Suffix List
 - [qeeqbox_social-analyzer](https://github.com/ramazansancar/qeeqbox_social-analyzer) -
