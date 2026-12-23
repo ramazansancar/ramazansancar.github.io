@@ -179,14 +179,18 @@ looking for my website? go to
   No description provided.
 - [vercel-test (1)](https://github.com/ramazansancar/vercel-test) - No
   description provided.
-- [webmaster-gateway (1)](https://github.com/ramazansancar/webmaster-gateway) -
-  No description provided.
+- [webmaster-gateway (1)](https://github.com/ramazansancar/webmaster-gateway)
+  ([homepage](https://ramazansancar.github.io/webmaster-gateway/)) - Self-hosted
+  gateway for Google Search Console, Bing Webmaster Tools, Yandex, IndexNow,
+  Naver, Seznam and Baidu, plus technical SEO checks. One REST/OpenAPI API, CLI
+  and MCP server.
 - [website-homepage (1)](https://github.com/ramazansancar/website-homepage) - No
   description provided.
 - [yilmazev_protesto-api (1)](https://github.com/ramazansancar/yilmazev_protesto-api) -
   No description provided.
 - [bing-webmaster-api (0)](https://github.com/ramazansancar/bing-webmaster-api) -
-  No description provided.
+  Local HTTP API, CLI and MCP server for Bing Webmaster Tools and IndexNow. For
+  new setups, use webmaster-gateway.
 - [browser-info-dashboard (0)](https://github.com/ramazansancar/browser-info-dashboard)
   ([homepage](https://browser-info-dashboard.vercel.app)) - No description
   provided.
@@ -204,7 +208,8 @@ looking for my website? go to
   ([homepage](https://raw.githack.com/ramazansancar/GitLatte_patr0n/site/index.html)) -
   URL extraction from a text inside or url page
 - [google-search-console-api (0)](https://github.com/ramazansancar/google-search-console-api) -
-  Google Search Console analytics over HTTP, CLI and MCP
+  Local HTTP API, CLI and MCP server for Google Search Console Search Analytics:
+  clicks, impressions, CTR and position. For new setups, use webmaster-gateway.
 - [grasspow-TelegramStickersDownloadBot (0)](https://github.com/ramazansancar/grasspow-TelegramStickersDownloadBot) -
   No description provided.
 - [mertcangokgoz_usom-adguard-mirror (0)](https://github.com/ramazansancar/mertcangokgoz_usom-adguard-mirror) -
