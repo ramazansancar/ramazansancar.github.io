@@ -7,7 +7,7 @@ catalogue info. if you want to learn how to set one up yourself, go to
 looking for my website? go to
 [https://ramazansancar.github.io](https://ramazansancar.github.io) instead.
 
-## Projects (93)
+## Projects (94)
 
 > **Note** Forks with more than 1 star are included in this list. This is
 > because a few forks are permenant forks of other projects.
@@ -175,6 +175,8 @@ looking for my website? go to
   A repository containing projects made using React
 - [streamcord-role-bot (1)](https://github.com/ramazansancar/streamcord-role-bot) -
   Bot to assign role on first message for Streamcord PTB
+- [tkashkin.github.io (1)](https://github.com/ramazansancar/tkashkin.github.io)
+  ([homepage](https://tkashkin.github.io)) - My homepage
 - [twitch-moderation-bot-Venfu (1)](https://github.com/ramazansancar/twitch-moderation-bot-Venfu) -
   No description provided.
 - [vercel-test (1)](https://github.com/ramazansancar/vercel-test) - No
@@ -249,7 +251,7 @@ looking for my website? go to
   kaynak köprü. Sadece bulut seri no + kullanıcı/şifre ile çalışır — yerel ağ
   (LAN) gerekmez.
 
-## Forks (281)
+## Forks (280)
 
 > **Note** I have forked a lot of projects for OSS contributions.
 
@@ -559,8 +561,6 @@ looking for my website? go to
 - [timezone](https://github.com/ramazansancar/timezone)
   ([homepage](http://bigeasy.github.io/timezone)) - Full-blown timezone aware
   date math and formatting for JavaScript in 2.7k.
-- [tkashkin.github.io](https://github.com/ramazansancar/tkashkin.github.io)
-  ([homepage](https://tkashkin.github.io)) - My homepage
 - [tr.javascript.info](https://github.com/ramazansancar/tr.javascript.info)
   ([homepage](https://javascript.info)) - Modern JavaScript Tutorial in Turkish
 - [trackerslist](https://github.com/ramazansancar/trackerslist) - An updated
